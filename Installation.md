@@ -41,3 +41,12 @@ docker pull ulboralabs/ulboracms
 #### Logging Level Access Key
 * LOGGING_KEY (key for access to log lever REST service)
   * when not set, defaults to: 45sdbb2345
+
+### Run Ulbora CMS (not Docker)
+1. Run ./main to start Ulbora CMS on a Linux platform
+   * On other platforms, run main for your platform
+
+## OR
+
+### Docker Installation
+   * On Docker, ./main will automatically run
