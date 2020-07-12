@@ -5,3 +5,5 @@ UlboraCMS is a self-contained CMS (no database needed) written in Golang. It use
 [View Site](https://github.com/Ulbora/ulboracms/wiki/View-Site)
 
 [Administration](https://github.com/Ulbora/ulboracms/wiki/Administration)
+
+[Templates](https://github.com/Ulbora/ulboracms/wiki/Templates)
