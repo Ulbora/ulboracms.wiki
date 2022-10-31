@@ -35,6 +35,8 @@ docker pull ulboralabs/ulboracms
 * EMAIL_PASSWORD (Email server password)
 * EMAIL_PORT (Email server port)
 * CONTACT_MAIL_SENDER_ADDRESS (Email sender address)
+* CONTACT_MAIL_TO_ADDRESS (Email Address that receives form data)
+* USE_OFFICE_365 (true if using Microsoft Office 365 address)
 * CONTACT_MAIL_SUBJECT (Contact Mail Subject)
   * when not set, defaults to: Ulbora CMS Message
     
